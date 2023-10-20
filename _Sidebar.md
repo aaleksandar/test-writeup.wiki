@@ -1,1 +1,0 @@
-Sidebar instead of subfolders?
